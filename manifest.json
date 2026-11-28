@@ -1,0 +1,21 @@
+{
+  "name": "매일 루틴",
+  "short_name": "매일 루틴",
+  "description": "수면·몸무게·운동·감사 일기·인생 질문·반성·하루 질문을 매일 남기는 개인 루틴 노트",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6EE",
+  "theme_color": "#FAF6EE",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
